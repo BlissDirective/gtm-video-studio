@@ -7,8 +7,6 @@ name: Stats Refresh
 # stats" button in the app covers the rest.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "10 7 * * *"
 
 concurrency:
   group: stats-refresh

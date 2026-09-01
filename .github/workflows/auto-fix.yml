@@ -6,8 +6,6 @@ name: Auto-Fix Loop
 # Next app. The build-runner cron also sweeps before its finalizer.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/30 * * * *"
 
 concurrency:
   group: auto-fix-run

@@ -3,8 +3,6 @@ name: Long Clip Worker
 # Produces long clips (Veo-3.1 extend / auto-stitch) for queued clip_jobs.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/30 * * * *"
   push:
     paths:
       - packages/clips/**

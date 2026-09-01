@@ -7,8 +7,6 @@ name: Build Runner
 # when no run is active the route returns immediately (cheap).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/15 * * * *"
 
 concurrency:
   group: build-runner

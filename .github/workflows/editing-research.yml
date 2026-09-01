@@ -7,8 +7,6 @@ name: Editing Research
 # this job is just the trigger.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 7 * * 1" # Mondays 07:00 UTC
 
 concurrency:
   group: editing-research

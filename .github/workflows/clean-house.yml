@@ -8,8 +8,6 @@ name: Clean House Auto-Advance
 # click via each run's atomic lock.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/15 * * * *"
 
 concurrency:
   group: clean-house-run

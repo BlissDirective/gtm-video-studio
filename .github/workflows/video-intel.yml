@@ -5,8 +5,6 @@ name: Video Intel Worker
 # them through Claude vision, and writes the blueprint. Analysis only.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/30 * * * *"
   push:
     paths:
       - packages/intel/**

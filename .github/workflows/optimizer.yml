@@ -5,8 +5,6 @@ name: Weekly Optimizer
 # carrying a one-tap prompt-template revision. Runs inside the Next app.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 8 * * 1"
 
 concurrency:
   group: optimizer-run

@@ -6,8 +6,6 @@ name: Daily Intelligence
 # (plain HTTP), so this job just triggers it.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "30 6 * * *"
 
 concurrency:
   group: intelligence-run

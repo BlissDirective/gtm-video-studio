@@ -7,8 +7,6 @@ name: MVDA Cut Agent
 # (packages/agent/src/session-state.ts), not here.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "*/30 * * * *"
   push:
     paths:
       - packages/agent/**
