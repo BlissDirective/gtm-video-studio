@@ -5,10 +5,6 @@ name: Video Intel Worker
 # them through Claude vision, and writes the blueprint. Analysis only.
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - packages/intel/**
-      - .github/workflows/video-intel.yml
 
 concurrency:
   group: video-intel

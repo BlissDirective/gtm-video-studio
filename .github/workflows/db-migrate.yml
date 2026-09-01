@@ -7,10 +7,6 @@ name: DB Migrate
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - supabase/migrations/**
-      - .github/workflows/db-migrate.yml
 
 env:
   SUPABASE_PROJECT_REF: reffwibuitzrkertuuvy

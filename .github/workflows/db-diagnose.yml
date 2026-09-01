@@ -5,9 +5,6 @@ name: DB Diagnose
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - .github/workflows/db-diagnose.yml
 
 env:
   SUPABASE_PROJECT_REF: reffwibuitzrkertuuvy

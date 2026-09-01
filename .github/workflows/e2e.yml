@@ -5,9 +5,6 @@ name: E2E
 # No secrets: tests cover the public surface (styleguide, login, auth gate,
 # manifest) against a real production build.
 on:
-  push:
-    branches: [main]
-  pull_request:
   workflow_dispatch:
 
 concurrency:

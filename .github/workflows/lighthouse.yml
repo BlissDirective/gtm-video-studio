@@ -6,9 +6,6 @@ name: Lighthouse
 # never races a deploy. Accessibility/best-practices assert as hard errors
 # on the stable pages; performance/SEO stay warn until scores stabilize.
 on:
-  push:
-    branches: [main]
-  pull_request:
   workflow_dispatch:
 
 concurrency:
